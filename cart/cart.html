@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>XPloft</title>
+   <link rel="icon" type="image/png" href="/images/icons/favicon.png">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+   <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+   <section id="left-site">
+      <h1 class="name"><span class="xp">XP</span>loft</h1>
+
+      <div class="left-site-line first-line"></div>
+
+      <div class="top-container-btns">
+
+         <div class="left-btns home-btn">
+            <a href="/index.html">
+               <img src="/images/icons/Home.png">
+               <span class="btn-block">Home</span>
+            </a>
+         </div>
+
+         <div class="left-btns library-btn">
+            <a href="/library/library.html">
+               <img src="/images/icons/Tag.png">
+               <span class="btn-block">Library</span>
+            </a>
+         </div>
+
+         <div class="left-btns wishlist-btn">
+            <a href="/wishlist/wishlist.html">
+               <img src="/images/icons/Like.png">
+               <span class="btn-block">Wishlist</span>
+            </a>
+         </div>
+
+      </div>
+
+      <div class="left-site-line second-line"></div>
+
+      <div class="bottom-container-btns">
+
+         <div class="left-btns wallet-btn">
+            <a>
+               <img src="/images/icons/Wallet.png">
+               <span class="btn-block">Wallet&nbsp; | &nbsp;0.00$</span>
+            </a>
+         </div>
+         
+      </div>
+
+      <div class="left-site-line third-line"></div>
+
+      <div class="left-btns chat-btn">
+         <a>
+            <img src="/images/icons/Chat.png">
+            <span class="btn-block">Friends&nbsp; & &nbsp;Chat</span>
+         </a>
+   </section>
+
+
+   <header>
+      <div class="search-block">
+         <form id="search-bar">
+            <button type="submit"><img class="search-img" src="/images/icons/Search.png"></button>
+            <input type="text" placeholder="Search">
+         </form>
+         <div id="search-results"></div>
+      </div>
+      
+      <div class="profil-btns">
+         <div class="cart-block">
+            <p class="cart-elements"></p>
+            <img class="cart-btn" style="opacity: 1" src="/images/icons/Cart.png">
+         </div>
+
+         <img class="bell-btn" src="/images/icons/Bell.png">
+         <img class="profil-icon" src="/images/icons/Profil.png">
+      </div>
+   </header>
+
+   <main>
+      <div class="all-price">
+         <div id="total-price">Total: 0.00$</div>
+         <button class="buyAll-btn">Buy All</button>
+      </div>
+      <div id="game-cart"></div>
+   </main>
+
+   <div id="order-modal" class="modal">
+      <div class="modal-content">
+         <h2>Thank you for your order!</h2>
+         <p class="order-modal-text">Games are already in your library</p>
+         <div class="modal-btns">
+            <button class="go-library-btn">View in Library</button>
+            <button class="continue-btn">Continue</button>
+         </div>
+      </div>
+   </div>
+
+   <div id="payment-modal" class="modal">
+      <div class="modal-content">
+         <h2>Enter Card Details</h2>
+         <form id="payment-form">
+            <input type="text" id="card-number" placeholder="Card Number" maxlength="19" required>
+            <div class="MY-cvc">
+               <input type="text" id="card-expiry" placeholder="MM/YY" maxlength="5" required>
+               <input type="password" id="card-cvc" placeholder="CVC" maxlength="4" required>
+            </div>
+            <button type="submit" id="pay-btn">Buy</button>
+            <button id="cancel-payment">Cancel</button>
+         </form>
+         <p id="payment-error"></p>
+      </div>
+   </div>
+
+   <script src="/utils/cart-utils.js"></script>
+   <script src="/utils/game-listeners.js"></script>
+   <script src="/utils/search.js"></script>
+   <script src="cart.js"></script>
+</body>
+</html>

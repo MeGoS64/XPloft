@@ -1,0 +1,670 @@
+[
+   {
+      "id": "uncharted4",
+      "title": "Uncharted 4: A Thief's End",
+      "price": "30,99",
+      "image": "images/games/slider games/Uncharted4.jpg",
+      "video": "images/games/video/Uncharted4-video.mp4",
+      "description": [
+         "From the acclaimed developers at Naughty Dog comes Uncharted 4: A Thief’s End, the thrilling conclusion to Nathan Drake’s legendary treasure-hunting saga. Years after leaving his life of adventure behind, Nathan is drawn back into the dangerous world of thieves when his long-lost brother, Sam, reappears with a story of a lost pirate treasure. What begins as a quest for riches quickly turns into a deeply personal journey filled with intrigue, betrayal, and moral choices that will test the limits of brotherhood.",
+         "Travel across breathtaking, exotic locations — from lush tropical jungles and forgotten ruins to ancient cities and remote mountain peaks. Each environment is crafted with stunning attention to detail, making exploration feel like a true archaeological adventure. The world is alive with dynamic set pieces, challenging climbing sections, and hidden secrets that reward curious players who venture off the beaten path.",
+         "Uncharted 4 combines cinematic storytelling with fast-paced action gameplay, featuring intense gunfights, stealth mechanics, and fluid hand-to-hand combat. The game’s physics-based rope swinging and climbing systems add depth to exploration, while its Hollywood-level cutscenes seamlessly blend into gameplay. With its emotionally charged story, incredible visuals, and unforgettable characters, Uncharted 4 delivers one of the most spectacular finales in gaming history."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5-4430 / AMD Ryzen 3 1200",
+         "8 GB RAM",
+         "NVIDIA GTX 960 (4 GB) / AMD R9 290X (4 GB)",
+         "126 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i7-4770 / AMD Ryzen 5 1500X",
+         "16 GB RAM",
+         "NVIDIA GTX 1060 (6 GB) / AMD RX 570 (4 GB)",
+         "126 GB available space"
+      ],
+      "genres": [
+         "Action",
+         "Adventure",
+         "Open World",
+         "Singleplayer",
+         "Third-Person Shooter",
+         "Story Rich"
+      ],
+      "rating": 4.5,
+      "developer": "Naughty Dog",
+      "publisher": "PlayStation Publishing",
+      "realeaseDate": "19.10.2022",
+      "platforms": "Windows"
+   },
+   
+   {
+      "id": "cyberpunk2077",
+      "title": "Cyberpunk 2077",
+      "price": "24,99",
+      "image": "images/games/slider games/Cyberpunk2077.jpg",
+      "video": "images/games/video/Cyberpunk2077-video.mp4",
+      "description": [
+         "Step into the neon-lit streets of Night City in Cyberpunk 2077, an open-world RPG that redefines the genre with its immersive storytelling and expansive world. Play as V, a customizable mercenary with a variety of cybernetic enhancements, navigating a dystopian future where technology and humanity collide. Engage in high-stakes missions, form alliances with iconic characters, and make choices that shape the fate of the city.",
+         "Explore a sprawling metropolis filled with diverse districts, each with its own unique culture and challenges. From the towering skyscrapers of City Center to the gritty back alleys of Santo Domingo, every corner of Night City is alive with activity. Engage in combat using a mix of firearms, melee weapons, and hacking abilities, or choose to approach situations with stealth and diplomacy.",
+         "Cyberpunk 2077 features a rich narrative experience with branching storylines and multiple endings based on player choices. The game’s stunning visuals, dynamic weather system, and detailed character animations create an unparalleled level of immersion. With its blend of action, exploration, and deep storytelling, Cyberpunk 2077 offers a captivating journey through a world on the brink of chaos."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5-3570K / AMD FX-8310",
+         "8 GB RAM",
+         "NVIDIA GeForce GTX 780 / AMD Radeon RX 470",
+         "70 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i7-4790 / AMD Ryzen 3 3200G",
+         "12 GB RAM",
+         "NVIDIA GeForce GTX 1060 / AMD Radeon R9 Fury",
+         "70 GB available space"
+      ],
+      "genres": [
+         "Action RPG",
+         "Open World",
+         "Sci-Fi",
+         "Singleplayer"
+      ],
+      "rating": 4.2,
+      "developer": "CD Projekt Red",
+      "publisher": "CD Projekt",
+      "realeaseDate": "10.12.2020",
+      "platforms": "Windows"
+   },
+   {
+      "id": "heavyrain",
+      "title": "Heavy Rain",
+      "price": "7,99",
+      "image": "images/games/slider games/HeavyRain.jpg",
+      "video": "images/games/video/HeavyRain-video.mp4",
+      "description": [
+         "Heavy Rain is a gripping, cinematic thriller that follows the story of four individuals whose lives becom intertwined in a desperate search for a missing child. With a unique blend of interactive drama and action-ad venture gameplay, Heavy Rain offers a deeply personal and emotionally charged experience.",
+         "Play as Ethan Mars, a desperate father searching for his missing son, or as other characters , each with their own motivations and backstories. Make choices that impact the story and its multiple endings , and engage in intense action sequences that require quick reflexes and strategic thinking.",
+         "Heavy Rain features a rich, atmospheric soundtrack and stunning visuals that bring the world to life. With its focus on storytelling and character development, Heavy Rain offers a unique gaming experience that will keep you on the edge of your seat."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i3-530 / AMD Phenom II X4 940",
+         "2 GB RAM",
+         "NVIDIA GeForce GTX 460 / AMD Radeon HD 6850",
+         "20 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5-750 / AMD Phenom II X4 965",
+         "4 GB RAM",
+         "NVIDIA GeForce GTX 660 / AMD Radeon HD 7870",
+         "20 GB available space"
+      ],
+      "genres": [
+         "Adventure",
+         "Interactive Drama",
+         "Mystery",
+         "Singleplayer",
+         "Story Rich",
+         "Psychological Thriller"
+      ],
+      "rating": 4.1,
+      "developer": "Quantic Dream",
+      "publisher": "Quantic Dream",
+      "realeaseDate": "24.06.2020",
+      "platforms": "Windows"
+   },
+   {
+      "id": "honkaiStarRail",
+      "title": "Honkai: Star Rail",
+      "price": "Free",
+      "image": "images/games/slider games/HonkaiStarRail.jpg",
+      "video": "images/games/video/HonkaiStarRail-video.mp4",
+      "description": [
+         "Embark on an interstellar journey in Honkai: Star Rail, a turn-based RPG set in the expansive Honkai universe. Players take on the role of the Trailblazer, a character with the ability to traverse different worlds and dimensions. Join a diverse cast of characters, each with unique abilities and backgrounds, as you explore the mysteries of the universe and battle against the forces of Honkai.",
+         "Travel through beautifully crafted worlds, from lush alien landscapes to futuristic cities, each filled with secrets and challenges. Engage in strategic turn-based combat that requires careful planning and team synergy. Collect powerful relics, upgrade your characters, and customize your playstyle to overcome formidable foes.",
+         "Honkai: Star Rail features a rich narrative experience with deep lore and engaging character interactions. The game’s stunning visuals, dynamic animations, and immersive soundtrack create a captivating atmosphere that draws players into its cosmic adventure. With its blend of exploration, combat, and storytelling, Honkai: Star Rail offers an unforgettable journey through the stars."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5-4430 / AMD Ryzen 3 1200",
+         "8 GB RAM",
+         "NVIDIA GeForce GTX 960 / AMD Radeon R9 290X",
+         "30 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i7-4770 / AMD Ryzen 5 1500X",
+         "16 GB RAM",
+         "NVIDIA GeForce GTX 1060 / AMD RX 570",
+         "30 GB available space"
+      ],
+      "genres": [
+         "RPG",
+         "Turn-Based Combat",
+         "Sci-Fi",
+         "Singleplayer"
+      ],
+      "rating": 4.3,
+      "developer": "miHoYo",
+      "publisher": "miHoYo",
+      "realeaseDate": "26.04.2023",
+      "platforms": "Windows"
+   },
+
+   {
+      "id": "ghostrunner",
+      "title": "Ghostrunner",
+      "price": "15,99",
+      "image": "images/games/slider games/Ghostrunner.jpg",
+      "video": "images/games/video/Ghostrunner-video.mp4",
+      "description": [
+         "Step into the shoes of a cybernetic ninja in Ghostrunner, a fast-paced action platformer set in a dystopian future. As the last Ghostrunner, you must climb the megastructure known as Dharma Tower to confront the tyrannical Keymaster and restore order to a world on the brink of collapse. With lightning-fast reflexes and deadly precision, navigate through treacherous environments filled with deadly traps and relentless enemies.",
+         "Ghostrunner combines fluid parkour mechanics with intense combat, allowing players to dash, wall-run, and slash their way through hordes of foes. The game’s unique one-hit-kill system adds a layer of challenge, requiring players to master their movements and timing. Each level is designed with verticality in mind, encouraging exploration and experimentation with different routes.",
+         "Featuring stunning visuals, a pulsating soundtrack, and a gripping narrative, Ghostrunner delivers an adrenaline-pumping experience that keeps players on the edge of their seats. With its blend of action, platforming, and cyberpunk aesthetics, Ghostrunner is a thrilling journey through a futuristic world filled with danger and intrigue."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5-4590 / AMD FX-8350",
+         "8 GB RAM",
+         "NVIDIA GeForce GTX 970 / AMD Radeon RX 580",
+         "15 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i7-6700 / AMD Ryzen 5 1600",
+         "16 GB RAM",
+         "NVIDIA GeForce GTX 1070 / AMD Radeon RX Vega 56",
+         "15 GB available space"
+      ],
+      "genres": [
+         "Action",
+         "Platformer",
+         "Cyberpunk",
+         "Singleplayer",
+         "First-Person"
+      ],
+      "rating": 4.4,
+      "developer": "One More Level",
+      "publisher": "All in! Games",
+      "realeaseDate": "27.10.2020",
+      "platforms": "Windows"
+   },
+
+   {
+      "id": "rdr2",
+      "title": "Red Dead Redemption 2",
+      "price": "62,50",
+      "image": "images/games/top games/RDR2.jpg",
+      "video": "images/games/video/RDR2-video.mp4",
+      "description": [
+            "Experience the epic tale of Arthur Morgan, an outlaw and member of the Van der Linde gang, in Red Dead Redemption 2. Set in a vast and immersive open world, this action-adventure game takes players on a journey through the dying days of the American Wild West. As Arthur, navigate a world filled with danger, betrayal, and moral dilemmas while trying to survive against rival gangs, lawmen, and the encroaching forces of civilization.",
+            "Explore a richly detailed environment that includes diverse landscapes such as mountains, forests, swamps, and bustling towns. Engage in dynamic gameplay that allows for both action-packed shootouts and peaceful moments of fishing, hunting, or simply enjoying the scenery. The game’s deep narrative is complemented by a cast of memorable characters and choices that impact the story’s outcome.",
+            "Red Dead Redemption 2 features stunning visuals, realistic animations, and an immersive soundtrack that brings the world to life. With its blend of storytelling, exploration, and action, it stands as one of the greatest achievements in gaming history."
+      ],
+      "minRequirements": [
+            "Windows 10/11 (64-bit)",
+            "Intel Core i5-2500K / AMD FX-6300",
+            "8 GB RAM",
+            "NVIDIA GeForce GTX 770 / AMD Radeon R9 280",
+            "150 GB available space"
+      ],
+      "recomRequirements": [
+            "Windows 10/11 (64-bit)",
+            "Intel Core i7-4770K / AMD Ryzen 5 1500X",
+            "12 GB RAM",
+            "NVIDIA GeForce GTX 1060 / AMD Radeon RX 480",
+            "150 GB available space"
+      ],
+      "genres": [
+            "Action",
+            "Adventure",
+            "Open World",
+            "Western",
+            "Singleplayer",
+            "Multiplayer"
+      ],
+      "rating": 4.8,
+      "developer": "Rockstar Games",
+      "publisher": "Rockstar Games",
+      "realeaseDate": "05.11.2019",
+      "platforms": "Windows"
+   },
+
+   {
+      "id": "baldursGate3",
+      "title": "Baldur's Gate 3",
+      "price": "22,50",
+      "image": "images/games/top games/Baldur'sGate3.jpg",
+      "video": "images/games/video/Baldur'sGate3-video.mp4",
+      "description": [
+            "Embark on a grand adventure in Baldur's Gate 3, a critically acclaimed RPG set in the Dungeons & Dragons universe. Players create their own character and form a party of diverse companions, each with unique abilities and backgrounds. Explore the rich lore of the Forgotten Realms as you uncover ancient secrets, battle formidable foes, and make choices that shape the fate of the world.",
+            "The game features a deep and engaging narrative with branching storylines and multiple endings based on player decisions. Engage in tactical turn-based combat that requires strategic thinking and teamwork. The world is filled with interactive elements, allowing players to solve puzzles, discover hidden treasures, and engage in meaningful conversations with NPCs.",
+            "Baldur's Gate 3 combines stunning visuals, immersive storytelling, and classic RPG mechanics to deliver an unforgettable gaming experience. Whether playing solo or with friends in multiplayer mode, it offers countless hours of exploration, combat, and character development."
+      ],
+      "minRequirements": [
+            "Windows 10/11 (64-bit)",
+            "Intel Core i5-4690 / AMD FX-4350",
+            "8 GB RAM",
+            "NVIDIA GeForce GTX 970 / AMD Radeon RX 480",
+            "150 GB available space"
+      ],
+      "recomRequirements": [
+            "Windows 10/11 (64-bit)",
+            "Intel Core i7-4770 / AMD Ryzen 5 1500X",
+            "16 GB RAM",
+            "NVIDIA GeForce GTX 1060 / AMD Radeon RX 580",
+            "150 GB available space"
+      ],
+      "genres": [
+            "RPG",
+            "Turn-Based Combat",
+            "Fantasy",
+            "Singleplayer",
+            "Multiplayer"
+      ],
+      "rating": 4.9,
+      "developer": "Larian Studios",
+      "publisher": "Larian Studios",
+      "realeaseDate": "03.08.2023",
+      "platforms": "Windows"
+      },
+
+      {
+         "id": "gta5",
+         "title": "Grand Theft Auto V",
+         "price": "31,25",
+         "image": "images/games/top games/GTA5.jpg",
+         "video": "images/games/video/GTA5-video.mp4",
+         "description": [
+            "Step into the sprawling open world of Los Santos in Grand Theft Auto V, an action-adventure game that redefines the genre with its immersive storytelling and dynamic gameplay. Play as three distinct characters — Michael, Franklin, and Trevor — each with their own unique skills and backgrounds. Switch between them seamlessly as you navigate a world filled with crime, heists, and high-stakes missions.",
+            "Explore a vast and diverse environment that includes urban areas, countryside, mountains, and oceans. Engage in a wide range of activities, from high-speed chases and shootouts to leisurely pursuits like golfing, tennis, or simply enjoying the scenery. The game’s rich narrative is complemented by a cast of memorable characters and a satirical take on modern society.",
+            "Grand Theft Auto V features stunning visuals, a dynamic weather system, and an expansive online multiplayer mode that allows players to team up for heists and other activities. With its blend of action, exploration, and storytelling, it stands as one of the most iconic games in the series and a landmark achievement in gaming history."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core 2 Quad Q6600 / AMD Phenom 9850",
+         "4 GB RAM",
+         "NVIDIA 9800 GT / AMD HD 4870",
+         "72 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5-3470 / AMD X8 FX-8350",
+         "8 GB RAM",
+         "NVIDIA GTX 660 / AMD HD 7870",
+         "72 GB available space"
+      ],
+      "genres": [
+         "Action",
+         "Adventure",
+         "Open World",
+         "Crime",
+         "Singleplayer",
+         "Multiplayer"
+      ],
+      "rating": 4.7,
+      "developer": "Rockstar North",
+      "publisher": "Rockstar Games",
+      "realeaseDate": "14.04.2015",
+      "platforms": "Windows"
+   },
+
+   {
+      "id": "godOfWarRagnarok",
+      "title": "God of War: Ragnarok",
+      "price": "42,50",
+      "image": "images/games/top games/GodOfWarRagnarok.jpg",
+      "video": "images/games/video/GodOfWarRagnarok-video.mp4",
+      "description": [
+         "Embark on an epic journey with Kratos and his son Atreus in God of War: Ragnarok, the highly anticipated sequel to the critically acclaimed God of War (2018). Set in the world of Norse mythology, players will face new challenges and formidable foes as they navigate the realms of Asgard, Midgard, and beyond. The game continues the story of Kratos as he grapples with his past while guiding Atreus on a quest to uncover the truth about their destiny.",
+         "Experience breathtaking visuals and immersive gameplay as you explore stunning environments filled with mythical creatures, ancient ruins, and hidden secrets. Engage in visceral combat that combines brutal melee attacks with powerful magic abilities. The game’s deep narrative is enriched by character development, emotional moments, and choices that impact the story.",
+         "God of War: Ragnarok features a rich soundtrack, dynamic weather effects, and a captivating world that draws players into its mythological lore. With its blend of action, exploration, and storytelling, it promises to deliver an unforgettable gaming experience."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5-2500K / AMD Ryzen 3 1200",
+         "8 GB RAM",
+         "NVIDIA GeForce GTX 970 / AMD Radeon RX 580",
+         "100 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i7-4770K / AMD Ryzen 5 1600",
+         "16 GB RAM",
+         "NVIDIA GeForce GTX 1070 / AMD Radeon RX Vega 56",
+         "100 GB available space"
+      ],
+      "genres": [
+         "Action",
+         "Adventure",
+         "Mythology",
+         "Singleplayer",
+         "Hack and Slash"
+      ],
+      "rating": 4.9,
+      "developer": "Santa Monica Studio",
+      "publisher": "Sony Interactive Entertainment",
+      "realeaseDate": "19.09.2024",
+      "platforms": "Windows"
+   },
+
+   {
+      "id": "genshinImpact",
+      "title": "Genshin Impact",
+      "price": "Free",
+      "image": "images/games/free games/GenshinImpact.jpg",
+      "video": "images/games/video/GenshinImpact-video.mp4",
+      "description": [
+         "Enter the enchanting world of Teyvat in Genshin Impact, an open-world action RPG that invites players to explore a vast and visually stunning landscape filled with magic, adventure, and mystery. As the Traveler, you embark on a quest to find your lost sibling while uncovering the secrets of the seven nations, each governed by a different elemental power.",
+         "Genshin Impact features a dynamic combat system that allows players to switch between characters with unique abilities and elemental affinities. Engage in real-time battles against a variety of foes, solve puzzles, and discover hidden treasures scattered throughout the world. The game’s expansive environment includes lush forests, towering mountains, ancient ruins, and bustling cities.",
+         "With its captivating storyline, rich lore, and regular updates introducing new characters and events, Genshin Impact offers an ever-evolving experience. The game’s stunning visuals, immersive soundtrack, and engaging gameplay make it a must-play for fans of action RPGs."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5 or equivalent",
+         "8 GB RAM",
+         "NVIDIA GeForce GT 1030 or AMD Radeon R7 260",
+         "30 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i7 or equivalent",
+         "16 GB RAM",
+         "NVIDIA GeForce GTX 1060 or AMD Radeon RX 580",
+         "30 GB available space"
+      ],
+      "genres": [
+         "Action RPG",
+         "Open World",
+         "Fantasy",
+         "Multiplayer",
+         "Gacha"
+      ],
+      "rating": 4.5,
+      "developer": "miHoYo",
+      "publisher": "miHoYo",
+      "realeaseDate": "28.09.2020",
+      "platforms": "Windows"
+   },
+
+   {
+      "id": "valorant",
+      "title": "Valorant",
+      "price": "Free",
+      "image": "images/games/free games/Valorant.jpg",
+      "video": "images/games/video/Valorant-video.mp4",
+      "description": [
+         "Enter the tactical world of Valorant, a free-to-play first-person shooter that combines precise gunplay with unique character abilities. Players assume the role of Agents, each with their own distinct skills and playstyles, as they engage in strategic 5v5 matches. The game’s focus on teamwork, communication, and strategy sets it apart from traditional shooters.",
+         "Valorant features a variety of maps, each designed for competitive gameplay with multiple objectives and tactical opportunities. Players must work together to outsmart their opponents, utilizing their Agents' abilities to gain an advantage in combat. The game’s gunplay is grounded in realism, requiring skillful aiming and positioning to succeed.",
+         "With its blend of tactical gameplay, character-driven mechanics, and regular updates introducing new content, Valorant offers a dynamic and engaging experience for both casual and competitive players. Its vibrant art style and immersive sound design further enhance the overall atmosphere of the game."
+      ],
+      "minRequirements": [
+         "Windows 7/8/10 (64-bit)",
+         "Intel Core 2 Duo E8400 (Intel) / Athlon 200GE (AMD)",
+         "4 GB RAM",
+         "Intel HD 4000 / Radeon R5 200",
+         "40 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 7/8/10 (64-bit)",
+         "Intel i3-4150 (Intel) / Ryzen 3 1200 (AMD)",
+         "4 GB RAM",
+         "GeForce GTX 730 / Radeon R7 240",
+         "40 GB available space"
+      ],
+      "genres": [
+         "First-Person Shooter",
+         "Tactical",
+         "Multiplayer",
+         "Competitive"
+      ],
+      "rating": 4.6,
+      "developer": "Riot Games",
+      "publisher": "Riot Games",
+      "realeaseDate": "02.06.2020",
+      "platforms": "Windows"
+   },
+
+   {
+      "id": "fallGuys",
+      "title": "Fall Guys: Ultimate Knockout",
+      "price": "Free",
+      "image": "images/games/free games/FallGuys.jpg",
+      "video": "images/games/video/FallGuys-video.mp4",
+      "description": [
+         "Dive into the chaotic world of Fall Guys: Ultimate Knockout, a free-to-play battle royale game that combines fun, competition, and colorful chaos. Players control jellybean-like characters as they compete in a series of wacky obstacle courses and mini-games, aiming to be the last one standing. With its vibrant art style and humorous gameplay, Fall Guys offers a lighthearted take on the battle royale genre.",
+         "Each match consists of multiple rounds, where players must navigate through challenging obstacles, avoid hazards, and outlast their opponents. The game features a variety of mini-games, from racing to survival challenges, ensuring that no two matches are the same. Players can customize their characters with a wide range of outfits and emotes, adding a personal touch to their jellybean avatars.",
+         "Fall Guys: Ultimate Knockout is designed for both casual and competitive play, making it accessible to players of all skill levels. Its fast-paced gameplay, quirky humor, and regular updates introducing new content keep the experience fresh and engaging. Whether playing solo or with friends, Fall Guys promises hours of laughter and fun in a whimsical world of colorful mayhem."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i3-2100 / AMD FX-6300",
+         "4 GB RAM",
+         "NVIDIA GeForce GTX 660 / AMD Radeon HD 7950",
+         "2 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5-2400 / AMD Ryzen 3 1200",
+         "8 GB RAM",
+         "NVIDIA GeForce GTX 970 / AMD Radeon R9 390",
+         "2 GB available space"
+      ],
+      "genres": [
+         "Battle Royale",
+         "Party Game",
+         "Multiplayer",
+         "Casual"
+      ],
+      "rating": 4.4,
+      "developer": "Mediatonic",
+      "publisher": "Devolver Digital",
+      "realeaseDate": "21.06.2020",
+      "platforms": "Windows"
+   },
+
+   {
+      "id": "wutheringWaves",
+      "title": "Wuthering Waves",
+      "price": "Free",
+      "image": "images/games/free games/WutheringWaves.jpg",
+      "video": "images/games/video/WutheringWaves-video.mp4",
+      "description": [
+         "Enter the haunting world of Wuthering Waves, a free-to-play action RPG that combines atmospheric storytelling with fast-paced combat. Players assume the role of a wanderer in a mysterious land filled with supernatural forces and ancient secrets. As you explore the eerie landscapes, uncover the truth behind the waves that shape the world and confront the dark entities that threaten its existence.",
+         "Wuthering Waves features a dynamic combat system that allows players to unleash powerful abilities and combos against a variety of foes. The game’s environments are richly detailed, with atmospheric visuals and haunting soundscapes that immerse players in its gothic setting. Engage in quests, solve puzzles, and interact with enigmatic characters as you unravel the mysteries of the waves.",
+         "With its blend of action, exploration, and narrative depth, Wuthering Waves offers a captivating experience for fans of action RPGs. The game’s regular updates introduce new content and challenges, ensuring that players always have something new to discover in this hauntingly beautiful world."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5-4430 / AMD Ryzen 3 1200",
+         "8 GB RAM",
+         "NVIDIA GeForce GTX 960 / AMD Radeon R9 290X",
+         "30 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i7-4770 / AMD Ryzen 5 1500X",
+         "16 GB RAM",
+         "NVIDIA GeForce GTX 1060 / AMD RX 570",
+         "30 GB available space"
+      ],
+      "genres": [
+         "Action RPG",
+         "Open World",
+         "Fantasy",
+         "Singleplayer",
+         "Multiplayer"
+      ],
+      "rating": 4.3,
+      "developer": "Kuro Game",
+      "publisher": "Kuro Game",
+      "realeaseDate": "15.06.2023",
+      "platforms": "Windows"
+   },
+
+   {
+      "id": "sekiroShadowsDieTwice",
+      "title": "Sekiro: Shadows Die Twice",
+      "percent": "20",
+      "price": "39,99",
+      "price-discount": "45,22",
+      "image": "images/games/discount games/Sekiro.jpg",
+      "video": "images/games/video/Sekiro-video.mp4",
+      "description": [
+         "Step into the shoes of a skilled shinobi in Sekiro: Shadows Die Twice, an action-adventure game that challenges players with its intense combat and intricate world design. Set in a reimagined late 1500s Sengoku period Japan, players take on the role of Wolf, a lone warrior on a quest to rescue his kidnapped lord and seek revenge on his enemies. With a focus on stealth, exploration, and precise swordplay, Sekiro offers a unique blend of action and strategy.",
+         "The game features a dynamic combat system that emphasizes timing, posture, and skillful use of the grappling hook. Players can engage in intense one-on-one duels or stealthily eliminate enemies from the shadows. The world is filled with hidden secrets, challenging bosses, and intricate level design that rewards exploration and experimentation.",
+         "Sekiro: Shadows Die Twice is known for its punishing difficulty and rewarding gameplay, making it a must-play for fans of action games. With its stunning visuals, atmospheric soundtrack, and deep lore, it delivers an unforgettable experience that keeps players coming back for more."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5-2500K / AMD Ryzen 5 1400",
+         "4 GB RAM",
+         "NVIDIA GeForce GTX 970 / AMD Radeon RX 560",
+         "25 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i7-3770 / AMD Ryzen 5 1600",
+         "8 GB RAM",
+         "NVIDIA GeForce GTX 1060 / AMD Radeon RX 580",
+         "25 GB available space"
+      ],
+      "genres": [
+         "Action",
+         "Adventure",
+         "Stealth",
+         "Singleplayer",
+         "Soulslike"
+      ],
+      "rating": 4.8,
+      "developer": "FromSoftware",
+      "publisher": "Activision",
+      "realeaseDate": "22.03.2019",
+      "platforms": "Windows"
+   },
+
+   {
+      "id": "marvelsSpiderMan2",
+      "title": "Marvel's Spider-Man 2",
+      "percent": "10",
+      "price": "49,99",
+      "price-discount": "38,25",
+      "image": "images/games/discount games/SpiderMan2.jpg",
+      "video": "images/games/video/Marvel'sSpider-Man2-video.mp4",
+      "description": [
+         "Swing into action with Marvel's Spider-Man 2, the highly anticipated sequel that continues the adventures of Peter Parker and Miles Morales. Set in a sprawling open-world New York City, players can switch between the two iconic heroes as they face new threats and uncover a deeper conspiracy that threatens the city. With enhanced web-swinging mechanics, dynamic combat, and a rich narrative, this game promises to deliver an unforgettable superhero experience.",
+         "Explore a beautifully rendered New York City, from the bustling streets of Manhattan to the serene parks of Queens. Engage in thrilling combat against a variety of villains, utilizing each hero's unique abilities and gadgets. The game features a compelling storyline filled with twists, character development, and emotional moments that resonate with fans of the Spider Man franchise.",
+         "Marvel's Spider-Man 2 showcases stunning visuals, fluid animations, and an immersive soundtrack that captures the essence of being a superhero. With its blend of action, exploration, and storytelling, it stands as a testament to the legacy of Spider Man in gaming."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i3-8100 / AMD Ryzen 3 3100",
+         "8 GB RAM",
+         "NVIDIA GeForce GTX 1650 / AMD Radeon RX 5500 XT",
+         "140 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5-8400 / AMD Ryzen 5 3600",
+         "16 GB RAM",
+         "NVIDIA GeForce RTX 3060 / AMD Radeon RX 5700",
+         "140 GB available space"
+      ],
+      "genres": [
+         "Action",
+         "Adventure",
+         "Open World",
+         "Superhero",
+         "Singleplayer"
+      ],
+      "rating": 4.7,
+      "developer": "Insomniac Games",
+      "publisher": "Sony Interactive Entertainment",
+      "realeaseDate": "20.10.2023",
+      "platforms": "Windows"
+   },
+
+   {
+      "id": "detroitBecomeHuman",
+      "title": "Detroit: Become Human",
+      "percent": "25",
+      "price": "19,99",
+      "price-discount": "13,87",
+      "image": "images/games/discount games/Detroit.jpg",
+      "video": "images/games/video/DetroitBecomeHuman-video.mp4",
+      "description": [
+         "Step into a future where androids coexist with humans in Detroit: Become Human, an interactive drama that explores the complexities of artificial intelligence and human emotion. Players control three distinct android characters — Kara, Connor, and Markus — each with their own unique perspectives and choices that shape the narrative. As tensions rise between humans and androids, players must navigate a world on the brink of revolution.",
+         "The game features a branching storyline with multiple endings based on player decisions, allowing for a deeply personalized experience. Engage in quick-time events, solve puzzles, and make moral choices that impact the fate of the characters and the world around them. The richly detailed environments and lifelike animations create an immersive atmosphere that draws players into its thought-provoking narrative.",
+         "Detroit: Become Human combines stunning visuals, a haunting soundtrack, and a compelling story that raises questions about identity, freedom, and what it means to be human. With its blend of storytelling, exploration, and character-driven gameplay, it offers a unique and unforgettable gaming experience."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5-2400 / AMD FX-8320",
+         "8 GB RAM",
+         "NVIDIA GeForce GTX 660 / AMD Radeon HD 7870",
+         "55 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i7-3770 / AMD Ryzen 5 1600",
+         "12 GB RAM",
+         "NVIDIA GeForce GTX 780 / AMD Radeon RX 580",
+         "55 GB available space"
+      ],
+      "genres": [
+         "Adventure",
+         "Interactive Drama",
+         "Sci-Fi",
+         "Singleplayer",
+         "Story Rich"
+      ],
+      "rating": 4.5,
+      "developer": "Quantic Dream",
+      "publisher": "Quantic Dream",
+      "realeaseDate": "18.06.2020",
+      "platforms": "Windows"
+   },
+
+   {
+      "id": "stray",
+      "title": "Stray",
+      "percent": "30",
+      "price": "29,99",
+      "price-discount": "10,50",
+      "image": "images/games/discount games/Stray.jpg",
+      "video": "images/games/video/Stray-video.mp4",
+      "description": [
+         "Embark on a heartwarming adventure as a stray cat in Stray, a unique indie game that combines exploration, puzzle-solving, and platforming. Set in a futuristic city inhabited by robots, players control a lost feline navigating through the neon-lit streets and hidden alleys. As you explore this vibrant world, uncover the mysteries of the city and find your way back home.",
+         "Stray features intuitive controls that allow players to leap, climb, and interact with the environment in a way that feels natural for a cat. Solve puzzles, avoid dangers, and interact with quirky robot characters as you uncover the story behind the city’s downfall. The game’s stunning visuals and atmospheric soundtrack create an immersive experience that captures the essence of being a curious cat in a dystopian world.",
+         "With its charming premise, engaging gameplay, and emotional narrative, Stray offers a refreshing take on the adventure genre. Whether you’re a cat lover or simply looking for a unique gaming experience, Stray promises to deliver an unforgettable journey through a beautifully crafted world."
+      ],
+      "minRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i5-2500K / AMD Ryzen 3 1200",
+         "8 GB RAM",
+         "NVIDIA GeForce GTX 780 / AMD Radeon RX 470",
+         "10 GB available space"
+      ],
+      "recomRequirements": [
+         "Windows 10/11 (64-bit)",
+         "Intel Core i7-3770 / AMD Ryzen 5 1600",
+         "16 GB RAM",
+         "NVIDIA GeForce GTX 1060 / AMD Radeon RX 580",
+         "10 GB available space"
+      ],
+      "genres": [
+         "Adventure",
+         "Indie",
+         "Platformer",
+         "Exploration",
+         "Singleplayer"
+      ],
+      "rating": 4.6,
+      "developer": "BlueTwelve Studio",
+      "publisher": "Annapurna Interactive",
+      "realeaseDate": "19.07.2022",
+      "platforms": "Windows"
+   }
+]

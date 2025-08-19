@@ -1,0 +1,187 @@
+#game-info {
+   margin: 30px 30px 15px 260px;
+}
+
+.container-discount {
+   margin-bottom: 20px;
+}
+
+.percent {
+   width: 80px;
+   font-size: 28px;
+}
+
+.base-price {
+   font-size: 14px;
+}
+
+.price-discount {
+   font-size: 20px;
+}
+
+.game-name {
+   font-size: 40px;
+   margin: 15px 0;
+}
+
+.info-video {
+   margin-bottom: 30px;
+   position: relative;
+   z-index: 10;
+   width: 100%;
+   height: auto;
+   border-radius: 20px;
+   box-shadow: 0 8px 32px 0 rgba(0,0,0,0.45), 0 2px 8px 0 rgba(255,255,255,0.10) inset;
+}
+
+
+.main-info {
+   display: flex;
+   justify-content: space-between;
+   gap: 40px;
+}
+
+.buy-block {
+   display: flex;
+   flex-direction: column;
+}
+
+.genre {
+   font-size: 30px;
+   margin-bottom: 20px;
+}
+
+.genres-block {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 15px;
+   margin-bottom: 30px;
+}
+
+.genres {
+   background-color: #333;
+   color: white;
+   padding: 10px 20px;
+   border-radius: 5px;
+   font-size: 16px;
+}
+
+.game-price {
+   font-size: 25px;
+   margin-bottom: 10px;
+}
+
+
+.buy-btn {
+   background-color: #008810;
+   color: white;
+   padding: 15px 30px;
+   border: none;
+   border-radius: 10px;
+   cursor: pointer;
+   font-size: 18px;
+   margin-bottom: 10px;
+   transition: background-color 0.3s ease;
+}
+
+.buy-btn:hover {
+   background-color: #006f0a;
+}
+
+.cart-and-wish {
+   display: flex;
+   align-items: center;
+   gap: 10px;
+}
+
+.add-cart-btn {
+   width: 100%;
+   background-color: #444;
+   color: white;
+   padding: 15px 30px;
+   border: none;
+   border-radius: 10px;
+   cursor: pointer;
+   font-size: 18px;
+   transition: background-color 0.3s ease;
+}
+
+.add-cart-btn:hover {
+   background-color: #333;
+}
+
+.add-wish-btn {
+   border: none;
+   display: flex;
+   align-items: center;
+   height: 51.6px;
+   background-color: #444;
+   padding: 15px 15px;
+   border-radius: 10px;
+   cursor: pointer;
+   transition: background-color 0.3s ease;
+}
+
+.add-wish-btn:hover {
+   background-color: #333;
+}
+
+.marks-block {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 10px;
+   margin-top: 25px;
+}
+
+.mark {
+   font-size: 38px;
+}
+
+.result-mark {
+   font-size: 35px;
+   color: #ffffff;
+}
+
+hr {
+   margin: 20px 0;
+   border: none;
+   border-top: 1px solid #444;
+}
+
+.detail-value {
+   color: #FF6F00;
+}
+
+.game-description {
+   font-size: 18px;
+   line-height: 1.6;
+   margin-top: 20px;
+   color: #ccc;
+}
+
+.system-requirements {
+   margin-top: 40px;
+}
+
+.requirements-table {
+   width: 100%;
+   margin-top: 20px;
+   border-spacing: 0;
+}
+
+.requirements-table th {
+   background-color: #333;
+   font-size: 18px;
+   padding: 14px;
+}
+
+.requirements-table td {
+   padding-top: 10px;
+   line-height: 2;
+   font-size: 15px;
+}
+
+.specs {
+   color: #939393;
+}
